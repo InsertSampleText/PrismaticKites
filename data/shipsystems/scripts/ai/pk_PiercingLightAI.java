@@ -57,7 +57,7 @@ public class pk_PiercingLightAI implements ShipSystemAIScript {
 			float fluxLevel = ship.getFluxLevel();
 			float arc = 15f;
 			float angle = ship.getFacing();
-			float systemRange = 1000;
+			float systemRange = 700;
 
 			if (((hardFluxLevel <= 0.66f) && (fluxLevel <= 0.8f))) {
 				if (target != null) {

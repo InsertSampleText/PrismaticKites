@@ -1,3 +1,18 @@
+v0.2.5
+SAVE COMPATIBLE
+-adjusted AI of Piercing Light
+-Piercing light changes
+--lowered cooldown from 5 to 3
+--lowered fluxcost/sec from 750 to 600
+--lowered fluxuse from 250 to 200
+--reduced turn rate debuff
+--removed hard flux trait
+-lowered dp cost of the special Mega Kites from 15 to 12
+-changed Standard variant of Alabaster
+-changed Alabaster and Sable dp from 18 to 19
+-decreased Terminator Kite refit time from 2.5 to 2
+-adjusted fleet points for Mega-Kite line and Uber-Kite line
+
 v0.2.4
 SAVE COMPATIBLE
 -changed an error with VRAM Optimizer (thanks Ichronosl)

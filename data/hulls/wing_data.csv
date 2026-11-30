@@ -3,4 +3,4 @@ pk_minikite_square_wing,pk_minikite_square_Bomber,"bomber5, bomber, merc, ind, l
 pk_minikite_triangle_wing,pk_minikite_triangle_Fighter,"fighter5, fighter, merc, ind, midline_bp, pk_KiteCrafterDrone_bp",1,0.8,6,12,V,2000,500,,3,FIGHTER,Miniturized Kite - Fighter,12,7500,,,,,,,,,,,,,2.1
 pk_minikite_line_wing,pk_minikite_line_Support,"fighter5, interceptor, merc, ind, hightech_bp, pk_KiteCrafterDrone_bp",1,0.8,6,12,V,2000,500,,2,FIGHTER,Miniturized Kite - Support,16,7500,,,,,,,,,,,,,2.2
 pk_minikite_dot_wing,pk_minikite_dot_Solo,"fighter5, fighter, merc, ind, midline_bp, pk_KiteCrafterDrone_bp",1,0.8,6,14,BOX,8000,1000,,1,FIGHTER,Miniturized Kite - Solo,20,9000,,,,,,,,,,,,,2.3
-pk_minikite_black_wing,pk_minikite_black_terminator,"no_drop, no_sell, high",3,,10,0,BOX,0,500,,6,SUPPORT,Miniturized Kite - Support,2.5,10000,,,,,,,,,,,,,
+pk_minikite_black_wing,pk_minikite_black_terminator,"no_drop, no_sell, high",3,,10,0,BOX,0,500,,6,SUPPORT,Miniturized Kite - Support,2,10000,,,,,,,,,,,,,

@@ -20,6 +20,7 @@ public class pk_PiercingLightStats extends BaseShipSystemScript {
 	public static float EXPLOSION_DAMAGE_REDUCTION = .9f;
 	public static float SHIELD_SIZE_BONUS = 120;
 	public static float MASS_BONUS = 500f;
+	public static float TURN_RATE_DEBUFF = .25f;
 
 	public static final float MAX_TIME_MULT = 2f;
 	// public static final float MIN_TIME_MULT = 0.1f;
@@ -53,8 +54,8 @@ public class pk_PiercingLightStats extends BaseShipSystemScript {
 			stats.getMaxSpeed().modifyPercent(id, SPEED_BONUS * effectLevel);
 			stats.getAcceleration().modifyPercent(id, SPEED_BONUS * 2 * effectLevel);
 
-			stats.getTurnAcceleration().modifyMult(id, .25f);
-			stats.getMaxTurnRate().modifyMult(id, .25f);
+			stats.getTurnAcceleration().modifyMult(id, 1 - TURN_RATE_DEBUFF * effectLevel);
+			stats.getMaxTurnRate().modifyMult(id, 1 - TURN_RATE_DEBUFF * effectLevel);
 
 			stats.getHullDamageTakenMult().modifyMult(id, 1f - DAMAGE_REDUCTION * effectLevel);
 			stats.getArmorDamageTakenMult().modifyMult(id, 1f - DAMAGE_REDUCTION * effectLevel);

@@ -4,7 +4,7 @@
   "displayName": "Standard",
   "goalVariant": true,
   "fluxCapacitors": 10,
-  "fluxVents": 0,
+  "fluxVents": 1,
   "quality": 1,
   "permaMods": [],
   "hullMods": [
@@ -12,24 +12,23 @@
     "auxiliarythrusters",
     "fluxcoil",
     "hardenedshieldemitter",
-    "heavyarmor",
-    "frontemitter"
+    "frontemitter",
+    "missleracks"
   ],
   "weaponGroups": [
     {
       "autofire": false,
       "mode": "ALTERNATING",
       "weapons": {
-        "WS 001": "harpoon",
-        "WS 002": "harpoon"
+        "WS 001": "gorgon",
+        "WS 002": "gorgon",
+        "WS 003": "gorgon"
       }
     },
     {
       "autofire": false,
       "mode": "LINKED",
-      "weapons": {
-        "WS 003": "lightdualmg"
-      }
+      "weapons": {}
     }
   ],
   "modules": [],
