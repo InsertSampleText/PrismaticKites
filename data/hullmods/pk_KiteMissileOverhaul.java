@@ -11,8 +11,10 @@ import com.fs.starfarer.api.impl.campaign.ids.Stats;
 public class pk_KiteMissileOverhaul extends BaseHullMod {
 
 	public static float AMMO_BONUS = 75f;
-	public static float ROF_MULT = 75f;
+	public static float ROF_MULT = 100f;
+	public static float RANGE_BONUS = 50f;
 	public static float BALLISTIC_ROF_DEBUFF = 50f;
+	public static float BALLISTIC_RANGE_DEBUFF = 10f;
 
 	public static float CR_PENALTY = 0.60f;
 	public static float PENALTY = 40f;
@@ -25,8 +27,10 @@ public class pk_KiteMissileOverhaul extends BaseHullMod {
 	public void applyEffectsBeforeShipCreation(HullSize hullSize, MutableShipStatsAPI stats, String id) {
 		stats.getMissileAmmoBonus().modifyPercent(id, AMMO_BONUS);
 		stats.getMissileRoFMult().modifyMult(id, 1f + (ROF_MULT * 0.01f));
+		stats.getMissileWeaponRangeBonus().modifyMult(id, 1 + (RANGE_BONUS * 0.01f));
 		stats.getPeakCRDuration().modifyMult(id, CR_PENALTY);
 		stats.getBallisticRoFMult().modifyMult(id, 1f - (BALLISTIC_ROF_DEBUFF * 0.01f));
+		stats.getBallisticWeaponRangeBonus().modifyMult(id, 1f - (BALLISTIC_RANGE_DEBUFF * 0.01f));
 	}
 
 	@Override
@@ -61,7 +65,9 @@ public class pk_KiteMissileOverhaul extends BaseHullMod {
 		if (index == 0) return "" + (int) AMMO_BONUS + "%";
 		if (index == 1) return "" + (int) ROF_MULT + "%";
 		if (index == 2) return "" + (int) ((1 - CR_PENALTY) * 100) + "%";
-		if (index == 3) return "" + (int) (BALLISTIC_ROF_DEBUFF) + "%";
+		if (index == 3) return "" + (int) RANGE_BONUS + "%";
+		if (index == 4) return "" + (int) (BALLISTIC_ROF_DEBUFF) + "%";
+		if (index == 5) return "" + (int) (BALLISTIC_RANGE_DEBUFF) + "%";
 		return null;
 	}
 	

@@ -12,7 +12,7 @@
   "shieldRadius": 58,
   "viewOffset": 0,
   "builtInMods": [
-    "safetyoverrides"
+    "unstable_injector"
   ],
   "weaponSlots": [
     {

@@ -22,6 +22,7 @@ public class pk_KiteBallisticOverhaul extends BaseHullMod {
 	//public static float MISSILE_SPEED_DEBUFF = 10f;
 	//public static float MISSILE_AMMO_DEBUFF = 10f;
 	public static float MISSILE_ROF_DEBUFF = 50f;
+	public static float FLUX_REDUCTION = 15f;
 
 
 	public static float CR_PENALTY = 0.80f;
@@ -54,14 +55,15 @@ public class pk_KiteBallisticOverhaul extends BaseHullMod {
 
 		stats.getWeaponHealthBonus().modifyPercent(id, TURRET_HEALTH_BONUS);
 		stats.getBallisticRoFMult().modifyMult(id, 1f + TURRET_ROF_BONUS * 0.01f);
+		stats.getBallisticWeaponFluxCostMod().modifyMult(id, 1f - (FLUX_REDUCTION * 0.01f));
 
 		stats.getBallisticWeaponRangeBonus().modifyPercent(id, (Float) mag.get(hullSize));
 
 		stats.getPeakCRDuration().modifyMult(id, CR_PENALTY);
 
-		stats.getMissileWeaponRangeBonus().modifyPercent(id, -MISSILE_RANGE_DEBUFF);
+		stats.getMissileWeaponRangeBonus().modifyMult(id, 1f - (MISSILE_RANGE_DEBUFF * 0.01f));
 		//stats.getMissileMaxSpeedBonus().modifyPercent(id, -MISSILE_SPEED_DEBUFF);
-		stats.getMissileRoFMult().modifyMult(id, (float) Math.round(MISSILE_ROF_DEBUFF * 0.01f));
+		stats.getMissileRoFMult().modifyMult(id, 1f - (MISSILE_ROF_DEBUFF * 0.01f));
 	
 		
 	}

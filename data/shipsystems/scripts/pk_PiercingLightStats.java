@@ -100,6 +100,8 @@ public class pk_PiercingLightStats extends BaseShipSystemScript {
 		stats.getArmorDamageTakenMult().unmodify(id);
 		stats.getEmpDamageTakenMult().unmodify(id);
 
+		stats.getHighExplosiveDamageTakenMult().unmodify(id);
+
 		// stats.getShieldDamageTakenMult().unmodify(id);
 		// stats.getShieldUnfoldRateMult().unmodify(id);
 

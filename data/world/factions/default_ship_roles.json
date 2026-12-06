@@ -12,6 +12,7 @@
 		"pk_super_lavender_Beam": 10,
 		"pk_uber_alabaster_Standard": 10,
 		"pk_uber_sable_Standard": 10,
+		"pk_super_hazel_Standard": 10,
 
 	},
 	"combatSmall":{
@@ -26,6 +27,7 @@
 		"pk_super_lavender_Beam": 10,
 		"pk_uber_alabaster_Standard": 10,
 		"pk_uber_sable_Standard": 10,
+		"pk_super_hazel_Standard": 10,
 	},
 	"combatMedium":{
 		"pk_mega_cannalily_Escort": 5,

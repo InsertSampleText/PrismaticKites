@@ -3,12 +3,11 @@
   "hullId": "pk_super_vermillion",
   "displayName": "Assault",
   "goalVariant": true,
-  "fluxCapacitors": 2,
+  "fluxCapacitors": 10,
   "fluxVents": 2,
   "quality": 1,
   "permaMods": [],
   "hullMods": [
-    "missleracks",
     "eccm",
     "armoredweapons",
     "auxiliarythrusters"

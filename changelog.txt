@@ -1,3 +1,26 @@
+v0.2.6
+SAVE COMPATIBLE
+-changed Gamboge Safety Override to Unstable Injector
+-Vermillion changes:
+--changed built in hullmod Unstable Injector to Expanded Missile Racks
+--changed variants accordingly
+--removed safe override from variant
+-removed tags from Mini-Kite line 
+-lowered tag levels of Mini-Kite line 5 -> 4
+-raised tier levels of Mini-Kite line 1 -> 2
+-increased max flux of Line
+-added an unmodify to Piercing Light so Alabaster takes proper explosion damage after system use
+-increased MicroKite Sling ammo/sec: 1 -> 2
+-added 50 emp damage to Kite Beam
+-added 50% missile range increase on Kite Missile Overhaul and 10% ballistic range debuff
+-added 15% flux reduction to Kite Ballistic Overhaul
+-buffs to Super-Kite line:
+--hull: 1500 -> 2250
+--max flux: 2000 -> 2500
+--flux diss: 135 -> 180
+--dp cost 4 -> 5
+-added Hazel variants
+
 v0.2.5
 SAVE COMPATIBLE
 -adjusted AI of Piercing Light
